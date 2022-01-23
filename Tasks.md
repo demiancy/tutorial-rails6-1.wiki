@@ -1,5 +1,5 @@
 Tasks aggregated to the project
 
-### Regenerate the database 
+### Regenerate database 
 
     rails dev:build
