@@ -2,15 +2,15 @@
 
 ### Mysql2
 Add support to mysql database  
-### Install
-Add the gem to project
+
+**Install**  
 
     gem install mysql2
 
 ### Devise
 Add support to authentication users
-### Install
-Add the gem to project  
+
+**Install**  
 
     gem install devise
 
@@ -41,11 +41,11 @@ Add the user model
 
 ### Nested Scaffold
 A scaffold command that generates a set of perfectly working nested resource
-### Install
-Add the gem to project
+
+**Install**  
 
     gem install nested_scaffold
 
-Use
+**Use**
 
     rails g scaffold Model attributes
