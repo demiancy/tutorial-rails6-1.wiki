@@ -1,13 +1,13 @@
 # Gems 
 
-## Mysql2
+### Mysql2
 Add support to mysql database  
 ### Install
 Add the gem to project
 
     gem install mysql2
 
-## Devise
+### Devise
 Add support to authentication users
 ### Install
 Add the gem to project  
@@ -39,7 +39,7 @@ Add the user model
 
     rails g device User
 
-## Nested Scaffold
+### Nested Scaffold
 A scaffold command that generates a set of perfectly working nested resource
 ### Install
 Add the gem to project
