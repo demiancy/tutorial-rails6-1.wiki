@@ -49,3 +49,14 @@ A scaffold command that generates a set of perfectly working nested resource
 **Use**
 
     rails g scaffold Model attributes
+
+### Stimulus Reflex
+A new way to craft modern, reactive web interfaces with Ruby on Rails.
+
+**Install**  
+
+    bundle add stimulus_reflex
+
+Run the generator  
+
+    bundle exec rails stimulus_reflex:install
