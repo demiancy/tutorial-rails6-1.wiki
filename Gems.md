@@ -60,3 +60,10 @@ A new way to craft modern, reactive web interfaces with Ruby on Rails.
 Run the generator  
 
     bundle exec rails stimulus_reflex:install
+
+### Pry-rails
+For debugging. 
+
+**Install**  
+
+    add gem 'pry-rails', :group => :development to Gemfile
